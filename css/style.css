@@ -1,0 +1,93 @@
+
+#messageBox {
+  padding: 20px;
+  padding-bottom: 80px;
+}
+
+#chatBox {
+  padding: 20px;
+  position: fixed;
+  bottom: 0;
+  background-color: #EEE;
+}
+
+#chatArea {
+  resize: none;
+  height: 50px;
+}
+
+#sendButton {
+  height: 50px;
+  font-weight: bold;
+  border-color: #679;
+  background-color: #679;
+}
+
+.message {
+  font-size: 125%;
+  border-width: 5px;
+}
+
+.myMessage {
+  position: relative;
+  border-color: #679;
+  background-color: #679;
+  color: white;
+  width: 300px;
+}
+
+.otherMessage {
+  position: relative;
+  border-color: #ddd;
+  width: 300px;
+}
+
+#container-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  margin-top: -200px;
+  margin-left: -120px;
+}
+
+#loadingBox {
+  text-align: center;
+  color: #999;
+}
+
+.spinner-grow {
+    display: inline-block;
+    width: 5rem;
+    height: 5rem;
+    vertical-align: text-bottom;
+    background-color: #CCC;
+    border-radius: 50%;
+    opacity: 0;
+    animation: spinner-grow .75s linear infinite;
+}
+
+@keyframes spinner-grow {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+#ruleBox {
+  font-size: 125%;
+  font-weight: bold;
+}
+
+.logo {
+  weight: 200px;
+  height: 200px;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #999;
+  font-style: italic;
+}
